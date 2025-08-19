@@ -5,7 +5,7 @@ import utilStyles from '../styles/utils.module.css';
 import Link from 'next/link';
  
 const name = 'Pauline Bernadette S. Ochoa';
-export const siteTitle = 'blogsite-OCHOA';
+export const siteTitle = 'Next.js Blog Site';
  
 export default function Layout({ children, home }) {
   return (
